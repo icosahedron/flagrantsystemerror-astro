@@ -1,9 +1,9 @@
 ---
 title: "About"
 pubDate: 2024-11-24
-updatedDate: 2026-08-24
+updatedDate: 2026-11-09
 description: "My name is Jay Kint."
-notionLastEdited: "2026-08-24T05:18:38.930000+00:00"
+notionLastEdited: "2026-11-09T02:33:00.617000+00:00"
 heroImage: "/images/covers/582b8bf9d8bd.jpg"
 heroImagePosition: 0.3667
 icon: "👋"
@@ -57,6 +57,12 @@ Below are some quotes I find inspirational:
 
 > “Use AI, not too much, mostly to connect with the intelligence of other human beings, not AI.”
 > — Dan Cohen, paraphrasing Michael Pollan
+
+> The buying of more books than one can read is nothing more than the soul reaching toward infinity.
+> — A. Edward Newton
+
+> If you think without writing, you only think you're thinking.
+> — Leslie Lamport
 
 
 

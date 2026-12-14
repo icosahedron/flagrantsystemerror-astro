@@ -1,10 +1,10 @@
 ---
 title: "Lean Roguelike (Part 3)"
 pubDate: 2026-08-29
-updatedDate: 2026-11-03
+updatedDate: 2026-12-09
 description: "Welcome back. We’ll continue our journey creating a roguelike in Lean with a little more terminal work, focusing on rudimentary input and output using Lean’s…"
 public: true
-notionLastEdited: "2026-11-03T03:01:46.179000+00:00"
+notionLastEdited: "2026-12-09T04:48:42.662000+00:00"
 heroImage: "/images/covers/2a0faf6738d0.png"
 heroImagePosition: 1
 icon: "💻"
@@ -73,9 +73,9 @@ For a simple test, we’ll exercise the following:
 We’ll just create a “lean” test function:
 
 ```javascript
-def TermTest : TerminalM Unit := do
+def TermTest (greeting : String) : TerminalM Unit := do
   let _ ← enterTerminal
-  write "Hello, world"
+  write greeting
   let x ← nextEvent
   let _ ← restoreTerminal
   match x with 
