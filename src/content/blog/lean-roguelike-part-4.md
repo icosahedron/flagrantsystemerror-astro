@@ -4,8 +4,8 @@ pubDate: 2026-11-06
 updatedDate: 2026-12-14
 description: "This article is not a monad tutorial. Rather, I show how the terminal system within this roguelike so far is implemented using a free monad."
 public: true
-notionLastEdited: "2026-12-14T06:17:05.980000+00:00"
-heroImage: "/images/covers/53eb426b9537.png"
+notionLastEdited: "2026-12-14T07:15:43.118000+00:00"
+heroImage: "/images/covers/11846dc60185.jpg"
 heroImagePosition: 0.5
 ---
 This article is not a monad tutorial. Rather, I show how the terminal system within this roguelike (so far) is implemented using a free monad.
