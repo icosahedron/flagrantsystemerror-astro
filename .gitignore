@@ -5,6 +5,9 @@ __pycache__/
 # generated types
 .astro/
 
+# vcs artifacts
+/.github/
+
 # dependencies
 node_modules/
 
@@ -27,6 +30,7 @@ pnpm-debug.log*
 
 # agent stuff
 .agent-container
+/.minimal/
 
 # local source checkout (often a symlink)
 code
@@ -37,3 +41,7 @@ recto.lst
 
 # local Notion export/cache data
 .notion-cache/
+
+**/.lake/
+**/target/**
+

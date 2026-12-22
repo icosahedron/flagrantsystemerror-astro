@@ -1,13 +1,15 @@
 ---
 title: "Lean Roguelike (Part 4)"
 pubDate: 2026-11-06
-updatedDate: 2026-12-14
+updatedDate: 2026-12-22
 description: "This article is not a monad tutorial. Rather, I show how the terminal system within this roguelike so far is implemented using a free monad."
 public: true
-notionLastEdited: "2026-12-14T07:15:43.118000+00:00"
+notionLastEdited: "2026-12-22T05:10:54.430000+00:00"
 heroImage: "/images/covers/11846dc60185.jpg"
 heroImagePosition: 0.5
 ---
+## Free Monads, or How to Do Nothing Until You Have To
+
 This article is not a monad tutorial. Rather, I show how the terminal system within this roguelike (so far) is implemented using a free monad.
 
 :::callout{icon="🧑‍💻"}

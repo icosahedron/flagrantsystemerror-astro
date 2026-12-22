@@ -228,16 +228,17 @@ LEAN_EXPORT lean_obj_res lean_terminal_try_next_event(lean_obj_arg world) {
   CtEvent event = ct_read_event();
   lean_obj_res lean_event;
 
-  switch (event.event_type) {
-  case TERMINAL_EVENT_NONE:
+  switch (event.tag) {
+  case Error:
+    return io_result_except_error(event.error);
+  case None:
     lean_event = mk_event_none();
     break;
-  case TERMINAL_EVENT_KEY:
-    lean_event = mk_event_key(event.data.key.code, event.data.key.modifiers);
+  case Key:
+    lean_event = mk_event_key(event.key.code, event.key.modifiers);
     break;
-  case TERMINAL_EVENT_RESIZE:
-    lean_event =
-        mk_event_resize(event.data.resize.width, event.data.resize.height);
+  case Resize:
+    lean_event = mk_event_resize(event.resize.width, event.resize.height);
     break;
   default:
     return io_result_except_error(
